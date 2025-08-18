@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [My Solution on Frontend Mentor](https://your-solution-url.com)
-- Live Site URL: [Live Demo](https://your-live-site-url.com)
+- Solution URL: [My Solution on Frontend Mentor]([https://your-solution-url.com](https://www.frontendmentor.io/solutions/responsive-results-summary-component-using-css-and-html-0OI6L9VpT4))
+- Live Site URL: [Live Demo]([https://your-live-site-url.com](https://mohamad0ahmad.github.io/Results-summary-component/))
 
 ---
 
